@@ -1,0 +1,9 @@
+{
+  "name": "crafted-future",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crafted Future studio website with a serverless contact form.",
+  "engines": {
+    "node": ">=18"
+  }
+}
